@@ -1,0 +1,2 @@
+class RetornarMenu(Exception):
+    pass

@@ -1,0 +1,20 @@
+{
+    "L1": {
+        "id": "L1",
+        "tamanho": "P",
+        "ocupado": false,
+        "apartamento": null
+    },
+    "L2": {
+        "id": "L2",
+        "tamanho": "M",
+        "ocupado": false,
+        "apartamento": null
+    },
+    "L3": {
+        "id": "L3",
+        "tamanho": "G",
+        "ocupado": false,
+        "apartamento": null
+    }
+}

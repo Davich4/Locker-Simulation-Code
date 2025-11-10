@@ -1,0 +1,17 @@
+{
+    "101": {
+        "nome": "Davi",
+        "apartamento": "101",
+        "senha": "1111"
+    },
+    "201": {
+        "nome": "Giovanna",
+        "apartamento": "201",
+        "senha": "2222"
+    },
+    "301": {
+        "nome": "Mari",
+        "apartamento": "301",
+        "senha": "3333"
+    }
+}
